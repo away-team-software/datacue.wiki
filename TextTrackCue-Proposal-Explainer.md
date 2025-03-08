@@ -1,3 +1,7 @@
+# Overview
+
+This page explains the motivation for the [proposal to expose TextTrackCue constructor in the web interface](../issues/35).
+
 ### Overview
 
 This page explains the motivation for the [proposal to expose TextTrackCue constructor in the web interface](https://github.com/WICG/datacue/issues/35).
@@ -54,4 +58,3 @@ The change required to enable this functionality could not be simpler and the po
 ### Summary
 
 This proposal yields equivalent functionality to DataCue API and addresses the challenge that caused the previous DataCue feature to be dropped.
-
