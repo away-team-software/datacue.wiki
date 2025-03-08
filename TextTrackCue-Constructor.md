@@ -4,12 +4,12 @@ This page explains the motivation for the [proposal to expose TextTrackCue const
 
 ### TextTrackCue History
 
-[VTTCue](https://www.w3.org/TR/webvtt1/#the-vttcue-interface) provides timed text support for video files in web browsers. This API is extended from [TextTrackCue](https://html.spec.whatwg.org/multipage/media.html#texttrackcue) which is widely supported in modern browsers.
+[VTTCue](https://www.w3.org/TR/webvtt1/#the-vttcue-interface) provides timed text support for video files on the web. This API is extended from [TextTrackCue](https://html.spec.whatwg.org/multipage/media.html#texttrackcue) which is widely supported in modern browsers.
 
 ![TextTrackCue_Support2502](https://github.com/user-attachments/assets/566d1a6c-50c9-4a1a-af55-6c3c9e0ce08e)
 [Screenshot from caniuse.com/textrackcue](https://caniuse.com/texttrackcue)
 
-[DataCue](https://wicg.github.io/datacue/#datacue-interface) was proposed to provide equivalent support for timed metadata and is also extended from TextTrackCue. DataCue was implemented and matured in Apple's WebKit, though this feature was dropped in accordance with W3C rules because only a single browser implemented this API.
+[DataCue](https://wicg.github.io/datacue/#datacue-interface) was proposed to provide equivalent support for timed metadata and is also extended from TextTrackCue. DataCue was implemented and matured in Apple's WebKit, though that feature was subsequently dropped in accordance with W3C rules because only a single browser implemented this API.
 
 ### DataCue Design
 
@@ -19,7 +19,7 @@ This page explains the motivation for the [proposal to expose TextTrackCue const
 
 [TextTrackCue is an abstract base class](https://developer.mozilla.org/en-US/docs/Web/API/TextTrackCue) for all types of cue, which means that it is designed to be extended. Hence it does not directly specify any attributes related to cue content and expects these attributes to be defined by the programmer in the extended cue class. VTTCue and DataCue are both examples of extended cue classes which inherit the properties of TextTrackCue.
 
-However, a user-defined cue extension is not currently possible in Javascript because the extended cue's constructor is unable to call the TextTrackCue constructor because this is prohibited by the web interface.
+However, a user-defined cue extension is not currently possible in Javascript. The extended cue's constructor is unable to call the TextTrackCue constructor because this is prohibited by the web interface.
 
 #### Extended Cue Example
 ````
@@ -75,4 +75,4 @@ When the video is played, the received cues drive event handlers which update co
 
 ![CustomCue7_Firefox](https://github.com/user-attachments/assets/aebf91f6-ecb1-4dee-a494-d2e234bc0303)
 
-This demo is built on a polyfill implementation of the proposed TextTrackCue design in order to demonstrate proof of concept and correct operation. The polyfill enables this demo to function correctly in all web browsers tested including Chrome, Safari and Firefox.
+This demo is built on a polyfill implementation of the proposed TextTrackCue API which demonstrates proof of concept and correct operation. The polyfill enables this demo to operate successfully in all web browsers tested - including Chrome, Safari and Firefox.
