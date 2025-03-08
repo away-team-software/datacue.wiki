@@ -1,10 +1,10 @@
 # Overview
 
-This page explains the motivation for the [proposal to expose TextTrackCue constructor in the web interface](../issues/35).
+This page records key topics regarding the [proposal to expose TextTrackCue constructor in the web interface](../issues/35).
 
-### Overview
+## Explainer
 
-This page explains the motivation for the [proposal to expose TextTrackCue constructor in the web interface](https://github.com/WICG/datacue/issues/35).
+This section explains the motivation behind the [proposal](../issues/35).
 
 ### TextTrackCue History
 
