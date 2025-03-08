@@ -1,4 +1,5 @@
 📔 Topics
 
  * DataCue API
- * TextTrackCue constructor
+ * [TextTrackCue constructor proposal](../issues/35)
+    * [Proposal explainer](TextTrackCue-Proposal-Explainer)
