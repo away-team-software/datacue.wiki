@@ -1,6 +1,6 @@
 ## Explainer
 
-This page explains the motivation for the [proposal to expose TextTrackCue constructor in the web interface](../issues/35).
+This page explains the motivation for the [proposal to expose TextTrackCue constructor in the web interface](https://github.com/WICG/datacue/issues/35).
 
 ### TextTrackCue History
 
@@ -54,3 +54,25 @@ The change required to enable this functionality is very simple and the potentia
 ### Summary
 
 This proposal yields equivalent functionality to DataCue API and addresses the challenge that caused the previous DataCue feature to be dropped.
+
+## Demos
+
+Example code has been created to test and demonstrate how custom cue extensions can be supported in web browsers if [this proposal](https://github.com/WICG/datacue/issues/35) is accepted.
+
+### Custom Cues Demo
+
+In this demo:
+
+ 1. Two user-defined custom cues are extended from TextTrackCue:
+    * Countdown cue contains a number;
+    * Colour cue contains an object with `foreground` and `background` attributes.
+ 1. A mixture of `CountdownCue` and `ColourCue` cues are created.
+ 1. Event listeners are added to `enter` and `exit` events for each cue.
+ 1. A TextTrack of `kind='metadata'` is attached to the `<video>` element in the page.
+ 1. All these cues are added to this track.
+
+When the video is played, the received cues drive event handlers which update count and colour display elements below the video. The handler code is able to accurately discriminate between the two types of custom cue and successfully update each element with the correct cue content for that display. An event log window records all cue events received by the handler, including the event type, media time, cue type and cue content - as shown below.
+
+![CustomCue7_Firefox](https://github.com/user-attachments/assets/aebf91f6-ecb1-4dee-a494-d2e234bc0303)
+
+This demo is built on a polyfill implementation of the proposed TextTrackCue design in order to demonstrate proof of concept and correct operation. The polyfill enables this demo to function correctly in all web browsers tested including Chrome, Safari and Firefox.
