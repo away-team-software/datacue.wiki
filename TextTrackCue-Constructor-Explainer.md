@@ -1,10 +1,6 @@
-# Overview
-
-This page records key topics regarding the [proposal to expose TextTrackCue constructor in the web interface](../issues/35).
-
 ## Explainer
 
-This section explains the motivation behind the [proposal](../issues/35).
+This page explains the motivation for the [proposal to expose TextTrackCue constructor in the web interface](../issues/35).
 
 ### TextTrackCue History
 
@@ -53,7 +49,7 @@ Custom cue extensions are functionally equivalent to the DataCue API design:
 
 In addition, an extended cue can define class functions which are not explicitly included in the DataCue API design.
 
-The change required to enable this functionality could not be simpler and the potential benefit to the web community is significant. As a result, browser implementers are more likely to adopt the proposed change.
+The change required to enable this functionality is very simple and the potential benefit to the web community is significant. As a result, browser implementers are more likely to adopt the proposed change.
 
 ### Summary
 
