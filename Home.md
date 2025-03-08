@@ -1,4 +1,4 @@
-Topics
+Index
 
  * DataCue API
     * [Explainer](https://github.com/WICG/datacue/blob/main/explainer.md)
