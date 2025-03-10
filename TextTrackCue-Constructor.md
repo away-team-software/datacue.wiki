@@ -71,6 +71,25 @@ In this demo:
  1. A TextTrack of `kind='metadata'` is attached to the `<video>` element in the page.
  1. All these cues are added to this track.
 
+#### Custom Cue Example: Colour
+````
+class ColourCue extends TextTrackCue {
+    // custom cue content
+    background;
+    foreground;
+
+    constructor(startTime, endTime, content) {
+        super(startTime, endTime); // inherit properties from TextTrackCue
+
+        // set custom cue content
+        if (typeof content == 'object') {
+            this.background = content.background;
+            this.foreground = content.foreground;
+        }
+    }    
+}
+````
+
 When the video is played, the received cues drive event handlers which update count and colour display elements below the video. The handler code is able to accurately discriminate between the two types of custom cue and successfully update each element with the correct cue content for that display. An event log window records all cue events received by the handler, including the event type, media time, cue type and cue content - as shown below.
 
 ![CustomCue7_Firefox](https://github.com/user-attachments/assets/aebf91f6-ecb1-4dee-a494-d2e234bc0303)
