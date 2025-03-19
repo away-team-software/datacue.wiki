@@ -1,10 +1,13 @@
-## Index
+## Proposals
 
 ### DataCue API
 
  * [Explainer](https://github.com/WICG/datacue/blob/main/explainer.md)
 
-### TextTrackCue constructor
+### TextTrackCue enhancements for programmatic subtitle and caption presentation
 
- * [Proposal issue](https://github.com/WICG/datacue/issues/35)
+ * [Explainer](https://github.com/WebKit/explainers/blob/main/texttracks/README.md)
+
+### Expose TextTrackCue constructor
+
  * [Explainer](TextTrackCue-constructor)
